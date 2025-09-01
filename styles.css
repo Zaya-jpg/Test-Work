@@ -1,0 +1,37 @@
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f9f9f9;
+  padding: 20px 40px;
+}
+#nav-bar {
+  color:#fff;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+nav a {
+  color: blue;
+  text-decoration: none;
+  margin: 0 15px;
+}
+#hero {
+
+  padding: 60px 20px;
+}
+}
+#header-img {
+  margin: 50px;
+  border-radius: 10px;
+}
+#hero button {
+  background: #ffb703;
+}
+.introduction {
+  color: black;
+}
+
